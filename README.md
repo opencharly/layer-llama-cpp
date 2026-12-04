@@ -42,7 +42,7 @@ my-ml-box:
 - `charly.yml` — the `llama-cpp:` candy entity (the env/path vars, the download
   plan step, the `check:` assertions, and the embedded `llama-cpp-skill:` skill
   entity).
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
